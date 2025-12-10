@@ -16,7 +16,7 @@ Sorting Algorithm — Merge Sort
 
 Merge Sort was chosen because:
 
-- It runs in **O(n log n)** in all cases  
+- It runs in O(n log n) in all cases  
 - It handles large datasets efficiently  
 - It is stable and predictable  
 - It outperforms Bubble Sort O(n²)  
